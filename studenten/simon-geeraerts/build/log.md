@@ -73,7 +73,7 @@
 
 ## Klaar voor de memo
 
-- Mijn eindscore: 13 van 13 inputs, op `gpt-6-luna`.
+- Mijn eindscore: 12 van 13 inputs, op `gpt-6-luna`.
 - Hoe groot was mijn steekproef? 13 testgevallen in één eindrun.
 - Welk cijfer vertrouw ik het minst? Mijn schatting van 30 klantvragen per maand. Ik heb dit nog niet bij Ford Geeraerts gemeten.
 - Wat verandert er aan mijn advies als dat cijfer fout is? Bij 15 in plaats van 30 vragen per maand halveert de tijdswinst en daalt de geschatte jaarlijkse waarde van ongeveer €2.280 naar ongeveer €1.140. De cloudoplossing blijft technisch mijn advies, maar de financiële opbrengst wordt lager.
